@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225240099
+# Name:NEERAJA MADASAMY
+# Date:01/12/2026
 
 
 # AIM:
@@ -37,6 +37,7 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
+<img width="602" height="568" alt="online exam use case" src="https://github.com/user-attachments/assets/5353b724-b0ea-4f6c-acf3-fd3a77518cb5" />
 
 
 
@@ -64,6 +65,7 @@ Create detailed charts that…
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
+<img width="790" height="667" alt="online exam communication" src="https://github.com/user-attachments/assets/0f3bc58f-7cfb-4443-a22d-1ab97537576e" />
 
 
 
@@ -116,6 +118,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="816" height="632" alt="online exam sequence" src="https://github.com/user-attachments/assets/5af567aa-deef-4d5d-ad72-db90705e107f" />
 
 
 
