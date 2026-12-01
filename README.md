@@ -58,6 +58,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="755" height="535" alt="exam class" src="https://github.com/user-attachments/assets/ab9abc77-b17a-4014-a70a-6a2a3b55cdbe" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -78,6 +79,7 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
+<img width="1101" height="550" alt="exam package" src="https://github.com/user-attachments/assets/8be4d2d2-d31e-4837-8e71-dfdf671fd79b" />
 
 
 
@@ -97,6 +99,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="1002" height="507" alt="exam activity" src="https://github.com/user-attachments/assets/e85e8613-4c7e-4ff8-8ccc-33c94172e953" />
 
 
 
